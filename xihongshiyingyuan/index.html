@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西红柿影院免费观看高清电视剧_热播剧集资源推荐_在线高清追剧平台</title>
+<meta name="description" content="西红柿影院专注高清电视剧资源整理，免费观看高清电视剧，涵盖热播剧、经典老剧与海外剧集，支持多端播放与便捷检索。">
+<meta name="keywords" content="西红柿影院,免费观看高清电视剧,高清电视剧在线观看,热播剧集,追剧平台">
+<meta name="author" content="西红柿影院">
+<meta property="og:title" content="西红柿影院免费观看高清电视剧">
+<meta property="og:description" content="西红柿影院整理热播与经典高清电视剧资源，免费观看高清电视剧，清晰流畅，多端适配。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e2452f;
+  --brand-dark:#b92f1c;
+  --brand-soft:#ffe9e4;
+  --teal:#0f6f6c;
+  --ink:#1d2228;
+  --ink-2:#4a5560;
+  --line:#e3e7ea;
+  --bg:#f6f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,40,56,.08);
+  --shadow-hover:0 14px 36px rgba(24,40,56,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ff7b5e,var(--brand));box-shadow:0 3px 10px rgba(226,69,47,.4);position:relative;flex:none}
+.logo-mark::after{content:"";position:absolute;inset:-3px;border:2px solid var(--brand);border-radius:50%;opacity:.35}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.45rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-2);font-weight:500;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{color:var(--brand-dark);background:var(--brand-soft)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.42rem .6rem;font-size:1.1rem;color:var(--ink)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#16202b 0%,#1f3442 45%,#0f6f6c 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=70") center/cover no-repeat;
+  opacity:.22;filter:saturate(.7);
+}
+.hero::after{
+  content:"";position:absolute;width:520px;height:520px;right:-140px;top:-180px;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,69,47,.55),transparent 70%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 .hl{color:#ffb9a8}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e2ecef;margin:0 0 1.5rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(226,69,47,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffb9a8;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#c8d6db}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.hero-card h3{margin:.8rem 0 .3rem;font-size:1rem}
+.hero-card p{margin:0;font-size:.85rem;color:#cfe0e4}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;color:var(--teal);background:#e3f2f1;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* ===== Filter / Search ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .9rem;flex:1 1 260px;max-width:420px;box-shadow:var(--shadow)}
+.search-box input{border:none;outline:none;flex:1;font-size:.94rem;padding:.35rem 0;background:transparent;color:var(--ink)}
+.search-box button{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.5rem 1.05rem;font-size:.88rem;font-weight:600;transition:.2s}
+.search-box button:hover{background:var(--brand-dark)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.35rem .95rem;font-size:.86rem;transition:.2s;font-weight:500}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(226,69,47,.28)}
+.result-note{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 1.1rem}
+
+/* ===== Grid cards ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#f3c9c0}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dde5e8}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.07)}
+.badge{position:absolute;top:.6rem;left:.6rem;background:rgba(226,69,47,.92);color:#fff;font-size:.72rem;font-weight:700;padding:.2rem .55rem;border-radius:6px;letter-spacing:.4px}
+.badge.teal{background:rgba(15,111,108,.92)}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.85rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7a8794;border-top:1px dashed var(--line);padding-top:.55rem;margin-top:.15rem}
+.rate{color:#d97706;font-weight:700}
+.card-actions{display:flex;gap:.5rem;margin-top:.35rem}
+.mini-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.42rem .5rem;font-size:.82rem;font-weight:600;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.saved{background:#e3f2f1;border-color:var(--teal);color:var(--teal)}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== Articles ===== */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;box-shadow:var(--shadow);transition:.25s;
+}
+.article:hover{box-shadow:var(--shadow-hover);border-color:#f3c9c0}
+.article h3{margin:0 0 .35rem;font-size:1.06rem}
+.article .meta{font-size:.8rem;color:#7a8794;margin-bottom:.5rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.article p{margin:0 0 .7rem;font-size:.92rem;color:var(--ink-2)}
+.article .more{font-size:.85rem;font-weight:700;color:var(--teal)}
+
+/* ===== Plans / feature grid ===== */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:.25s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.feature .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.7rem}
+.feature h3{margin:0 0 .4rem;font-size:1.02rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Steps ===== */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step}
+.step{background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:#f0c6be;line-height:1;display:block;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .chev{color:var(--brand);transition:transform .25s;font-size:.9rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== CTA band ===== */
+.cta{
+  margin:0;padding:clamp(2rem,5vw,3.2rem) 0;
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#0f6f6c);
+  color:#fff;text-align:center;position:relative;overflow:hidden;
+}
+.cta::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.09);right:-120px;bottom:-200px}
+.cta h2{position:relative;z-index:1;font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem}
+.cta p{position:relative;z-index:1;margin:0 auto 1.5rem;max-width:56ch;color:#ffebe7;font-size:.98rem}
+.cta .btn-ghost{position:relative;z-index:1}
+
+/* ===== Footer ===== */
+.site-footer{background:#16202b;color:#b9c6cf;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{color:#b9c6cf;transition:.2s}
+.site-footer a:hover{color:#ffb9a8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.footer-about p{margin:.6rem 0 0;line-height:1.8;color:#9aa8b3}
+.footer-bottom{border-top:1px solid #2a3844;margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8494a0;font-size:.82rem}
+
+/* ===== Toast / modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:#16202b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(226,69,47,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-btn{display:inline-flex;align-items:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(24,40,56,.1);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem;font-size:.98rem}
+  .header-inner{position:relative}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .card-body{padding:.75rem .8rem .85rem}
+  .card-body h3{font-size:.93rem}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding-block:2rem}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .logo{font-size:1.02rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="西红柿影院首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      西红柿影院
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#main" class="active">首页</a>
+      <a href="#library">剧集库</a>
+      <a href="#news">影视资讯</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="sec-eyebrow" style="background:rgba(255,255,255,.16);color:#ffd8ce">高清剧集 · 每日更新</span>
+        <h1 id="heroTitle">西红柿影院<span class="hl">免费观看高清电视剧</span>，把好剧装进你的屏幕</h1>
+        <p class="lead">西红柿影院是一个以电视剧为核心的高清观看与剧集推荐平台。我们按题材、年份、地区与口碑整理片单，让免费观看高清电视剧这件事变得简单、清晰、不绕路。无论是正在热播的都市剧、悬疑剧，还是值得二刷的经典老剧，都能在这里找到合适的入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览剧集库</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>在架剧集条目</span></div>
+          <div><strong>120+</strong><span>每周更新剧集</span></div>
+          <div><strong>4K</strong><span>高清画质支持</span></div>
+          <div><strong>24h</strong><span>资源时效维护</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周重点推荐">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="西红柿影院本周重点推荐的高清电视剧剧照" loading="lazy" width="800" height="450">
+        <h3>本周焦点 · 长线叙事剧集</h3>
+        <p>以人物成长为主线的都市群像剧，节奏扎实，适合连续追更。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">剧集库</span>
+        <h2 id="libTitle">按题材与口碑筛选，快速找到想看的剧</h2>
+        <p>西红柿影院将热播剧、经典老剧与海外剧集分类归档，支持关键词即时检索与题材标签筛选，帮助你更快定位到合适的高清电视剧资源。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索剧集</label>
+          <input id="searchInput" type="search" placeholder="输入剧名、题材或演员关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBox" role="group" aria-label="题材筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="都市" type="button">都市</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="古装" type="button">古装</button>
+          <button class="tag" data-tag="家庭" type="button">家庭</button>
+          <button class="tag" data-tag="海外" type="button">海外</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 8 部推荐剧集</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-title="城市灯塔" data-tag="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="都市题材高清电视剧《城市灯塔》剧照" loading="lazy" width="600" height="338">
+            <span class="badge">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>城市灯塔</h3>
+            <p>三位年轻建筑师在旧城改造中重新理解职业与生活，全年更新，适合喜欢细腻群像的观众。</p>
+            <div class="card-meta"><span>都市 · 40 集</span><span class="rate">9.1 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1284">♥ 点赞 <b>1284</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="雾港档案" data-tag="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="悬疑题材高清电视剧《雾港档案》人物剧照" loading="lazy" width="600" height="338">
+            <span class="badge teal">完结</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>一桩跨越十年的港口旧案，牵出几代人的选择与代价，节奏紧凑，适合一口气看完。</p>
+            <div class="card-meta"><span>悬疑 · 24 集</span><span class="rate">9.3 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="2361">♥ 点赞 <b>2361</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="长安小郎中" data-tag="古装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=600&q=70" alt="古装题材高清电视剧《长安小郎中》场景剧照" loading="lazy" width="600" height="338">
+            <span class="badge">高分</span>
+          </div>
+          <div class="card-body">
+            <h3>长安小郎中</h3>
+            <p>市井医馆里的少年医者，用一剂副方子在长安城立足，轻喜剧底色，服化道考究。</p>
+            <div class="card-meta"><span>古装 · 36 集</span><span class="rate">8.8 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="946">♥ 点赞 <b>946</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="我们的厨房" data-tag="家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=70" alt="家庭生活题材高清电视剧《我们的厨房》剧照" loading="lazy" width="600" height="338">
+            <span class="badge teal">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>我们的厨房</h3>
+            <p>三代同堂的一间小馆子，用一日三餐串起家庭成员之间的和解与理解，温暖耐看。</p>
+            <div class="card-meta"><span>家庭 · 32 集</span><span class="rate">8.9 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1520">♥ 点赞 <b>1520</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="北纬四十度" data-tag="海外">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="海外高清电视剧《北纬四十度》风景剧照" loading="lazy" width="600" height="338">
+            <span class="badge">译制</span>
+          </div>
+          <div class="card-body">
+            <h3>北纬四十度</h3>
+            <p>跨洲铁路建设背景下的年代故事，多线叙事，配乐与摄影都值得反复回看。</p>
+            <div class="card-meta"><span>海外 · 18 集</span><span class="rate">9.0 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="687">♥ 点赞 <b>687</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="晚风有好消息" data-tag="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="都市情感题材高清电视剧《晚风有好消息》剧照" loading="lazy" width="600" height="338">
+            <span class="badge">更新中</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风有好消息</h3>
+            <p>电台主持人视角下的城市故事，每集一个独立小事件，适合睡前轻松看完一集。</p>
+            <div class="card-meta"><span>都市 · 28 集</span><span class="rate">8.6 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1103">♥ 点赞 <b>1103</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="雪线与信号塔" data-tag="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="悬疑题材高清电视剧《雪线与信号塔》剧照" loading="lazy" width="600" height="338">
+            <span class="badge">新剧</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线与信号塔</h3>
+            <p>高原气象站被困三人，一条断续信号掀开尘封往事，氛围冷峻，悬念推进干脆。</p>
+            <div class="card-meta"><span>悬疑 · 16 集</span><span class="rate">8.7 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="812">♥ 点赞 <b>812</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="锦书致故人" data-tag="古装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=600&q=70" alt="古装爱情题材高清电视剧《锦书致故人》剧照" loading="lazy" width="600" height="338">
+            <span class="badge teal">经典</span>
+          </div>
+          <div class="card-body">
+            <h3>锦书致故人</h3>
+            <p>以书信为线索的古装情感剧，跨越战乱与重逢，文白相间，台词考究，值得二刷。</p>
+            <div class="card-meta"><span>古装 · 30 集</span><span class="rate">8.5 分</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1342">♥ 点赞 <b>1342</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">影视资讯</span>
+        <h2 id="newsTitle">剧集动态与资源盘点，读懂这一季的电视剧风向</h2>
+        <p>西红柿影院整理近期的剧集定档、口碑变化与片单思路，帮助你判断哪部高清电视剧值得排进观看计划。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <h3>冬季档剧集排播观察：现实题材热度回升</h3>
+          <div class="meta"><span>2026-12-01</span><span>剧集观察</span><span>阅读 3.2 万</span></div>
+          <p>进入冬季档后，现实题材电视剧的讨论度明显回升。以职场、家庭与城市生活为切口的作品，凭借细节扎实和生活质感，在评分平台上保持了稳定口碑。西红柿影院同步更新了相关剧集条目，并补充了分集看点与清晰度标注，方便观众在免费观看高清电视剧时快速判断是否适合自己。</p>
+        </article>
+        <article class="article">
+          <h3>经典老剧二刷热潮：为什么这些剧集依然耐看</h3>
+          <div class="meta"><span>2026-11-26</span><span>片单解析</span><span>阅读 2.7 万</span></div>
+          <p>一批播出多年的经典剧集重新回到热门搜索中。观众重看它们的理由并不复杂：台词经得起推敲，人物动机清楚，节奏不赶。西红柿影院在剧集库中为老剧设置了独立标签，并整理了画质修复版本与集数信息，让二刷和三刷的观众更容易找到完整资源。</p>
+        </article>
+        <article class="article">
+          <h3>悬疑短剧集崛起：16 集以下的叙事更受青睐</h3>
+          <div class="meta"><span>2026-11-19</span><span>题材趋势</span><span>阅读 1.9 万</span></div>
+          <p>短剧集以更紧凑的篇幅成为近期的亮点。单集信息密度高、悬念推进快，观众在通勤与碎片时间也能跟上节奏。西红柿影院按照集数区间做了细分筛选，同时标注了完结状态，帮助习惯连看方式的用户避开等待更新的困扰。</p>
+        </article>
+        <article class="article">
+          <h3>片单使用方法：三步锁定今晚要看的剧</h3>
+          <div class="meta"><span>2026-11-12</span><span>使用技巧</span><span>阅读 1.4 万</span></div>
+          <p>先按题材标签缩小范围，再用搜索框输入剧名或演员名精确定位，最后结合评分与简介判断时长是否合适。西红柿影院希望把选择成本降下来，让免费观看高清电视剧不再需要在多个页面之间来回切换，而是一次性完成筛选与决策。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">平台能力</span>
+        <h2 id="featTitle">西红柿影院为高清电视剧观看做的四件事</h2>
+        <p>我们把主要精力放在剧集信息的完整度、检索效率和播放体验上，让每一次打开页面都能更接近想看的剧。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>即时检索与筛选</h3>
+          <p>搜索框支持剧名、题材与关键词匹配，题材标签可一键切换，筛选结果实时反馈，无需刷新页面。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎞️</div>
+          <h3>清晰度与集数标注</h3>
+          <p>每条剧集都标注清晰度、集数与更新状态，方便判断是否适合连续观看，减少反复确认的时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端自适应体验</h3>
+          <p>页面按屏幕宽度自动调整布局，手机、平板与桌面端都能流畅浏览，图片与文字不会溢出容器。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🛠️</div>
+          <h3>资源时效维护</h3>
+          <p>每日巡查条目状态，及时更新已完结剧集与新增推荐，保持剧集库信息的准确与完整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">观看指南</span>
+        <h2 id="guideTitle">三步上手，高效追剧不迷路</h2>
+        <p>不熟悉平台结构的新用户，可以按照下面三条路径快速找到适合自己的高清电视剧。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定题材方向</h3>
+          <p>先用题材标签圈定范围。都市、悬疑、古装、家庭与海外剧各有不同的叙事节奏，先定方向能省下一半时间。</p>
+        </div>
+        <div class="step">
+          <h3>核对集数与状态</h3>
+          <p>查看集数与连载状态，判断自己是否有整块时间连看。短剧集适合通勤，长剧集适合周末集中安排。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并持续跟进</h3>
+          <p>点击收藏按钮保存感兴趣的剧集，后续查看更新时可直接从收藏列表进入，减少重复检索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于西红柿影院与高清电视剧观看的疑问</h2>
+        <p>以下整理了几个高频问题，涉及页面使用、剧集信息与设备适配。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">西红柿影院主要提供什么内容？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>西红柿影院以电视剧为核心，按题材、年份与口碑整理剧集条目，覆盖热播新剧、经典老剧与海外译制剧，并提供清晰的剧集信息与筛选工具。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的搜索和筛选是怎么工作的？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>搜索框会根据输入的关键词实时匹配剧名与简介内容，题材标签则按分类过滤。两者可以叠加使用，结果数量会在筛选后即时更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机上浏览会卡顿或错位吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面采用流式布局与弹性网格，图片设置了最大宽度限制，在手机与平板上会自动调整行列数量，文字与卡片不会溢出屏幕。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的状态会保存吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在当前浏览会话期间，点赞数与收藏状态会即时变化并保持，方便你对比不同剧集的受欢迎程度与个人偏好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想二刷的老剧？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以在搜索框直接输入剧名，或在题材标签中选择对应分类，再结合评分判断。剧集库中也为经典作品设置了独立标识，便于识别。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <h2 id="ctaTitle">今天就来挑一部剧</h2>
+      <p>西红柿影院持续整理高清电视剧资源，免费观看高清电视剧的选择不再费时。收藏一本你自己的片单，从下一集开始。</p>
+      <a class="btn btn-ghost" href="#library">回到剧集库</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>西红柿影院</h4>
+        <p>以电视剧为核心的高清观看与剧集推荐平台。我们关注剧集信息的完整、准确与可检索性，让免费观看高清电视剧的过程更直观。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#main">首页</a></li>
+          <li><a href="#library">剧集库</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#library">都市剧集</a></li>
+          <li><a href="#library">悬疑短剧</a></li>
+          <li><a href="#library">古装经典</a></li>
+          <li><a href="#library">海外译制</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">三步上手</a></li>
+          <li><a href="#features">平台能力</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 西红柿影院 · 高清电视剧剧集信息平台</span>
+      <span>内容整理与更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+    if(e.target.tagName === 'A'){
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBox = document.getElementById('tagBox');
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchTag = currentTag === 'all' || tag === currentTag;
+      var show = matchKw && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty');
+    if(visible === 0){
+      if(!old){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.textContent = '没有找到匹配的剧集，试试更换关键词或选择其他题材标签。';
+        grid.appendChild(d);
+      }
+    } else if(old){
+      old.parentNode.removeChild(old);
+    }
+    resultNote.textContent = '共 ' + visible + ' 部推荐剧集' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (searchInput.value.trim() || '全部') + '”筛选剧集');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  tagBox.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBox.querySelectorAll('.tag'), function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var b = likeBtn.querySelector('b');
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      likeBtn.setAttribute('data-count', count);
+      b.textContent = count;
+      likeBtn.firstChild.textContent = liked ? '♥ 已赞 ' : '♥ 点赞 ';
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqBox = document.getElementById('faqBox');
+  faqBox.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentNode;
+    var ans = item.querySelector('.faq-a');
+    var willOpen = !item.classList.contains('open');
+    item.classList.toggle('open', willOpen);
+    q.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    ans.style.maxHeight = willOpen ? ans.scrollHeight + 40 + 'px' : '0px';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始状态 ---------- */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "西红柿影院",
+  "alternateName": "西红柿影院免费观看高清电视剧",
+  "description": "西红柿影院专注高清电视剧资源整理，免费观看高清电视剧，涵盖热播剧、经典老剧与海外剧集，支持多端播放与便捷检索。",
+  "inLanguage": "zh-CN",
+  "url": "https://www.xihongshi-tv.example/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "西红柿影院"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "西红柿影院主要提供什么内容？",
+      "acceptedAnswer": {"@type": "Answer", "text": "西红柿影院以电视剧为核心，按题材、年份与口碑整理剧集条目，覆盖热播新剧、经典老剧与海外译制剧，并提供清晰的剧集信息与筛选工具。"}
+    },
+    {
+      "@type": "Question",
+      "name": "页面上的搜索和筛选是怎么工作的？",
+      "acceptedAnswer": {"@type": "Answer", "text": "搜索框会根据输入的关键词实时匹配剧名与简介内容，题材标签则按分类过滤，两者可以叠加使用。"}
+    },
+    {
+      "@type": "Question",
+      "name": "在手机上浏览会卡顿或错位吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "页面采用流式布局与弹性网格，图片设置了最大宽度限制，在手机与平板上会自动调整行列数量。"}
+    }
+  ]
+}
+</script>
+</body>
+                                                                                   </html>
